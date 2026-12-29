@@ -81,4 +81,8 @@ Arada RepoBul'a ait bir sunucu yoktur; `server.js` yalnızca dosyaları kendi bi
 - GitHub'ın oturumsuz kullanım sınırı vardır; arka arkaya çok arama yaparsan kısa süre beklemen gerekir.
 - RepoBul'un GitHub ile bağlantısı yoktur.
 
+## Lisans
+
+[MIT](LICENSE). Kullanabilir, değiştirebilir ve dağıtabilirsin.
+
 Geliştiren: [Mustafa Işık](https://www.mustafaisik.com.tr)
