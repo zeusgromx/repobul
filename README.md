@@ -2,6 +2,8 @@
 
 **GitHub'da aradığın açık kaynak projeyi Türkçe bul.**
 
+**[Canlı demoyu aç →](https://zeusgromx.github.io/repobul/)**
+
 Bir konu yaz; RepoBul GitHub'daki güncel açık kaynak projeleri Türkçe kısa açıklamalarıyla listelesin. Üyelik yok, kurulacak paket yok, derleme adımı yok.
 
 ![RepoBul ana sayfası: arama kutusu, popüler aramalar ve trend repolar](docs/ana-sayfa.png)
